@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mexican Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌮 Mexican Food Delivery</h1>
+    <p>Tacos, Burritos e muito mais</p>
+</header>
+
+<h2>🍔 Comidas</h2>
+<div class="container">
+
+    <div class="card">
+        <img src="fotos/taco.jpg" onerror="this.src='https://via.placeholder.com/200'">
+        <h3>Taco</h3>
+        <p>R$ 29.99</p>
+        <button onclick="addItem('Taco',29.99)">Adicionar</button>
+    </div>
+
+    <div class="card">
+        <img src="fotos/burrito.jpg" onerror="this.src='https://via.placeholder.com/200'">
+        <h3>Burrito</h3>
+        <p>R$ 35.50</p>
+        <button onclick="addItem('Burrito',35.50)">Adicionar</button>
+    </div>
+
+    <div class="card">
+        <img src="fotos/nachos.jpg" onerror="this.src='https://via.placeholder.com/200'">
+        <h3>Nachos</h3>
+        <p>R$ 40.90</p>
+        <button onclick="addItem('Nachos',40.90)">Adicionar</button>
+    </div>
+
+</div>
+
+<h2>🥤 Bebidas</h2>
+<div class="container">
+
+    <div class="card">
+         <img src="bedidas/mango.jpg" alt="Mango">
+        <h3>Mango</h3>
+        <p>R$ 25.00</p>
+        <button onclick="addItem('Mango',25)">Adicionar</button>
+    </div>
+
+    <div class="card">
+        <img src="bedidas/la naranja.jpg" alt="Naranja">
+        <h3>Naranja picante</h3>
+        <p>R$ 27.00</p>
+        <button onclick="addItem('Naranja',27)">Adicionar</button>
+    </div>
+
+    <div class="card">
+        <img src="bedidas/stitch.jpg" alt="stitch">
+        <h3>stitch</h3>
+        <p>R$ 29.00</p>
+        <button onclick="addItem('Naranja',19)">Adicionar</button>
+    </div>
+
+</div>
+
+<!-- CARRINHO -->
+<div class="cart">
+    <h2>🛒 Carrinho (<span id="count">0</span>)</h2>
+    <ul id="cartList"></ul>
+
+    <div class="total">
+        Total: R$ <span id="total">0.00</span>
+    </div>
+
+    <button class="checkout" onclick="finalizarCompra()">
+        Finalizar Pedido
+    </button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
